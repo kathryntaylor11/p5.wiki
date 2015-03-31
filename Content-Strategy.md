@@ -6,5 +6,5 @@ Each piece will have
 
 * Description
 * Thumbnail Image
-* 15-20 images
+* Full-size images
 
