@@ -1,2 +1,10 @@
 ## What should be on your website?
-My art
+My art!
+
+## Portfolio Pieces
+Each piece will have
+
+* Description
+* Thumbnail Image
+
+
